@@ -1,0 +1,57 @@
+@import "tailwindcss";
+
+:root {
+  --bg-obsidian: #0c0b0a;
+  --surface-charcoal: #151311;
+  --surface-glass: rgba(16, 14, 12, 0.78);
+  --border-gold: rgba(200, 164, 107, 0.24);
+  --accent-gold: #c8a46b;
+  --accent-gold-bright: #e2c593;
+  --text-ivory: #f5f1ea;
+  --text-stone: #a89f93;
+  --font-serif: "Cormorant Garamond", "Didot", "Bodoni MT", "Georgia", serif;
+  --font-sans: "Plus Jakarta Sans", "Inter", "Segoe UI", system-ui, -apple-system, sans-serif;
+  --font-mono: "JetBrains Mono", "Cascadia Code", ui-monospace, monospace;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  padding: 0;
+  background-color: var(--bg-obsidian);
+  color: var(--text-ivory);
+  font-family: var(--font-sans), system-ui, -apple-system, sans-serif;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-serif-editorial {
+  font-family: var(--font-serif), Georgia, serif;
+}
+
+.font-mono-tech {
+  font-family: var(--font-mono), ui-monospace, monospace;
+}
+
+/* Custom sleek scrollbar for floor picker & modals */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+
+::-webkit-scrollbar-track {
+  background: rgba(255, 255, 255, 0.03);
+}
+
+::-webkit-scrollbar-thumb {
+  background: rgba(200, 164, 107, 0.35);
+  border-radius: 999px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 164, 107, 0.6);
+}
